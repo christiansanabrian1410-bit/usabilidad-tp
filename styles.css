@@ -1,0 +1,18 @@
+/* Estilos personalizados para mejorar la apariencia y usabilidad */
+body {
+    font-family: 'Roboto', sans-serif; /* Fuente Roboto para todo el sitio */
+}
+.menu-link {
+    color: #ffffff; /* Color blanco para los enlaces del menú */
+}
+.menu-link:hover {
+    color: #f59e0b; /* Color amarillo al pasar el mouse en los enlaces del menú */
+}
+.destacado {
+    color: #f59e0b; /* Color amarillo para resaltar texto importante */
+}
+.producto-card:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* Sombra al pasar el mouse en las tarjetas de producto */
+    transform: translateY(-4px); /* Pequeño desplazamiento hacia arriba al hacer hover */
+    transition-duration: 0.3s; /* Transición suave para el efecto hover */
+}

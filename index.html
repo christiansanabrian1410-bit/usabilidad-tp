@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  Sport center </title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    <header class="bg-blue-600 text-white fixed w-full top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold"> Sport Center </a>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-6">
+                    <li><a href="#inicio" class="menu-link">Inicio</a></li>
+                    <li><a href="#productos" class="menu-link">Productos</a></li>
+                    <li><a href="#nosotros" class="menu-link">Nosotros</a></li>
+                    <li><a href="#contacto" class="menu-link">Contacto</a></li>
+                </ul>
+            </nav>
+            <button id="menu-toggle" class="md:hidden text-white focus:outline-none" aria-label="Menú">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <div id="mobile-menu" class="hidden fixed top-0 left-0 w-full h-full bg-gray-900 bg-opacity-90 z-50">
+        <div class="bg-gray-800 w-80 h-full absolute right-0 p-6">
+            <div class="flex justify-end mb-4">
+                <button id="menu-close" class="text-white focus:outline-none" aria-label="Cerrar menú">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <nav class="block">
+                <ul class="space-y-4">
+                    <li><a href="#inicio" class="block text-lg text-white">Inicio</a></li>
+                    <li><a href="#productos" class="block text-lg text-white">Productos</a></li>
+                    <li><a href="#nosotros" class="block text-lg text-white">Nosotros</a></li>
+                    <li><a href="#contacto" class="block text-lg text-white">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <main class="pt-20 pb-10 container mx-auto px-4">
+        <section id="inicio" class="mb-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">Los Mejores Artículos Deportivos</h2>
+                    <p class="text-gray-600 mb-6">Encuentra todo lo que necesitas para tu deporte favorito. Calidad y variedad garantizadas.</p>
+                    <a href="#productos" class="bg-yellow-500 hover:bg-yellow-600 text-white font-semibold py-3 px-6 rounded-full transition duration-300 ease-in-out">Ver Productos</a>
+                </div>
+                <div>
+                    <img src= "fondo.jpg" alt= "la imagen es un fondo para el inicio de la pagina, el donde es de ccolor griz en el medio esta la palabra Sport backgroundd en blanco, tiene rayos de ccolres rojo, amarillo, azul, blanco y negro" < class="rounded-lg shadow-lg">
+                    <p class = "text-center mt-2 text-gray-500 text-sm"> Todas nuestras imagenes tienen texto alternativo </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos" class="mb-16">
+            <h2 class="text-2xl font-bold text-gray-800 mb-8 text-center">Nuestros Productos Destacados</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-lg shadow-md p-6 flex flex-col justify-between producto-card">
+                    <img src="guantes verdes.jpg" alt="Producto 1" class="rounded-md mb-4">
+                    <p class = "text-center mt-2 text-gray-500 text-sm"> </p>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2"> Guantes de boxeo. </h3>
+                    <p class="text-gray-600 mb-4"> Guantes de boxeo color rojo, Everlast, con abrojo, talle 14.</p>
+                    <p class="text-xl font-bold text-yellow-500 mb-4">$99.999</p>
+                    <button class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-full transition duration-300 ease-in-out">Agregar al Carrito</button>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-6 flex flex-col justify-between producto-card">
+                    <img src="mancuernas.jpg" alt="mancuernas de 35 kg por lado, extremos de color negro y el agarre color plateado" class="rounded-md mb-4">
+                    <p class = "text-center mt-2 text-gray-500 text-sm"> </p>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2"> Mancuernas de 35 kg</h3>
+                    <p class="text-gray-600 mb-4"> Mancuernas de metal, peso de 35 kg, con agarre antideslizante texturizado .</p>
+                    <p class="text-xl font-bold text-yellow-500 mb-4">$80.000</p>
+                    <button class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-full transition duration-300 ease-in-out"> Agregar al Carrito</button>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-6 flex flex-col justify-between producto-card">
+                    <img src="camiseta negra.jpg" alt="camiseta negra deportiva, es termica de color negro, de la marca nike, negra lisa con la pipa de nike en la derecha" class="rounded-md mb-4">
+                    <p class = "text-center mt-2 text-gray-500 text-sm"> </p>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2"> Camiseta termica negra</h3>
+                    <p class="text-gray-600 mb-4"> Camiseta negra nike del talle  S al 3XL. </p>
+                    <p class="text-xl font-bold text-yellow-500 mb-4">$45.700</p>
+                    <button class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-full transition duration-300 ease-in-out">Agregar al Carrito</button>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-6 flex flex-col justify-between producto-card">
+                    <img src="vendas de boxeo.jpg" alt="vendas de color negro lisa,  con abrojo , para una mejor adaptacion" class="rounded-md mb-4">
+                    <p class = "text-center mt-2 text-gray-500 text-sm"> </p>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Vendas deportivas  </h3>
+                    <p class="text-gray-600 mb-4">Vendas de boxeo color negro, con abrojo, x 2 mts. </p>
+                    <p class="text-xl font-bold text-yellow-500 mb-4">$19.500</p>
+                    <button class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-full transition duration-300 ease-in-out">Agregar al Carrito</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="mb-16">
+            <h2 class="text-2xl font-bold text-gray-800 mb-8 text-center">Sobre Nosotros</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <img src="empresa.jpg" alt="Sobre Nosotros" class="rounded-lg shadow-lg">
+                    <p class = "text-center mt-2 text-gray-500 text-sm"> gym de color griz obscuro</p>
+                </div>
+                <div>
+                    <p class="text-gray-700 text-lg">
+                        Somos una empresa dedicada a ofrecer los mejores artículos deportivos del mercado.
+                        Nuestra misión es proporcionar productos de alta calidad que ayuden a nuestros clientes a alcanzar sus metas deportivas.
+                        Con años de experiencia en el sector, nos enorgullecemos de nuestro excelente servicio al cliente y
+                        nuestra amplia variedad de productos, nuestra pagina web cuenta  con texto alternativo en todas sus imagenes.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="mb-16">
+            <h2 class="text-2xl font-bold text-gray-800 mb-8 text-center">Contáctanos</h2>
+            <div class="bg-white rounded-lg shadow-md p-8">
+                <p class="text-gray-700 text-lg mb-4 text-center">
+                    ¡Estamos aquí para ayudarte! Si tienes alguna pregunta, no dudes en contactarnos.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+                    <div>
+                        <h3 class="font-semibold text-gray-800">Teléfono:</h3>
+                        <p class="text-blue-600"> +54 11-7231-5664</p>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-800">Email:</h3>
+                        <p class="text-blue-600"> christiansanabrian1410@gmail.com </p>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-800"> Red social:</h3>
+                        <a href= https://www.instagram.com/christian_nun33z/?next=%2F > Instagram </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-200 text-gray-700 py-4 text-center">
+        <p>&copy; 2025 Sport Center. Todos los derechos reservados. | Diseñado por Cristian Nuñez y gemini. </p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const menuClose = document.getElementById('menu-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        const navLinks = document.querySelectorAll('.menu-link');
+        const sections = document.querySelectorAll('section');
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        menuToggle.addEventListener('click', toggleMobileMenu);
+        menuClose.addEventListener('click', toggleMobileMenu);
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', toggleMobileMenu);
+        });
+
+        document.addEventListener('click', (event) => {
+            if (!mobileMenu.classList.contains('hidden') && !mobileMenu.contains(event.target) && event.target !== menuToggle) {
+                toggleMobileMenu();
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', (event) => {
+                event.preventDefault();
+                const targetId = link.getAttribute('href').slice(1);
+                const targetSection = document.getElementById(targetId);
+
+                if (targetSection) {
+                    window.scrollTo({
+                        top: targetSection.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        function updateActiveNavLink() {
+            let currentSectionId = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= sectionTop - 100 && window.scrollY < sectionTop + sectionHeight - 100) {
+                    currentSectionId = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').slice(1) === currentSectionId) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveNavLink);
+    </script>
+</body>
+</html>
